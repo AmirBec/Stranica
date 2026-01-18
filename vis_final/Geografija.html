@@ -1,0 +1,101 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Geografija</title>
+<link href="style.css" rel="stylesheet" type="text/css">
+<script
+ src="https://code.jquery.com/jquery-1.12.4.min.js"
+ integrity="sha256-ZosEbRLbNQzLpnKIkEdrPv7lOy9C27hHQ+Xp8a4MxAQ="
+ crossorigin="anonymous">	
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Oswald&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/da7212fd7a.js" crossorigin="anonymous">
+</script>
+</head>
+
+<body>
+	<div id="wrapper">
+	<header id="header">
+		<div id="logo">
+			<h1>Geografija</h1> 
+		</div>
+		</header>
+			
+	<nav id="nav">
+		<ul>
+			<li><a href="index.html">Početna stranica</a></li>
+			<li><a href="Povijest.html">Povijest</a></li>
+			<li><a href="Geografija.html">Geografija</a>
+			<ul>
+				<li><a href="Klima.html">Klima</a></li>
+			</ul>
+			
+			</li>
+			<li><a href="Turizam.html">Turizam</a></li>
+		</ul>
+	<div id="social">
+		<a href="#"><i class="fab fa-facebook-square"></i></a>
+		<a href="#"><i class="fab fa-twitter-square"></i></a>
+		<a href="#"><i class="fab fa-instagram-square"></i></a>
+		
+	</div>
+	</nav>
+		
+		<hr>
+	
+<h2 id="sekcija1">Geografija</h2>
+	
+<p>Grad Visoko se prostire na površini od 233,62 km2 i nalazi se središnjem dijelu Bosne i Hercegovine. Graniči sa općinama Kiseljak, Busovača, Kakanj, Vareš, Breza, Ilijaš i Ilidža. Željezničkom prugom Bosanski Šamac–Sarajevo–Ploče, Visoko je povezano s gradovima u pravcu sjevera (Zenica) i u pravcu juga sve do Jadranskog mora (Neum, Ploče). Visoko je  regionalnim putevima povezan sa susjednim općinama i magistralnim putem sa Sarajevo i Zenicom. Izgradnjom prometnog koridora Vc, grad je dobio na značaju kao saobraćajno središte. Na području grada se nalazi sportski aerodrom u Moštrima. Prirodni resursi kojima raspolaže grad su poljoprivredno zemljište, šume, vode, te mineralne sirovine kao što su glina, gips, ugalj i različite vrste stijena.
+
+Prirodna sredina grada je određena dolinama rijeka Bosne i Fojnice, morfološkim diferencijacijama dolina sa padinama podbrda i vijencem visokih planina srednje Bosne - Ozrena, Vranice i Zvijezde. Prostor grada doseže relativno niske nadmorske visine i to od 399 do 1050m nadmorske visine, što je veoma povoljno sa stanovišta razvoja poljoprivredne proizvodnje, industrije, građenja i održavanja saobraćajnica i drugih sistema komunalne infrastrukture. Područje grada je smješteno na nadmorskog visini od 422 m.
+
+Brdoviti tereni na području grada čine oko 60% prostora i primorali su gradnju glavnih saobraćajnica u dolinama rijeka Bosne i Fojnice. Ovaj faktor je kroz historiju sputavao razvoj intenzivnije poljoprivredne proizvodnje i onemogućavao je upotrebu mehanizacije, izuzev u Visočkom polju čija je dužina 8 km a širina 2 km.</p>
+	
+<h2 id="sekcija1">Reljef</h2>
+	
+<p>Teritorij grada Visokog pripada širem području poznatom u geologiji kao Sarajevsko-Zenički bazen. U ovom bazenu pojavljuju se stijene koje sačinjavaju građu mlađih miocenskih sedimenata, dok se samo na krajnjem zapadnom dijelu pojavljuju najstarije paleozojske stijene. Jugozapadni okvir se sastoji od karbonskih i permskih škriljaca, krečnjaka i dolomita. Sjeveroistočni okvir sastavljen je od mlađih stijena, jurskih lapora i pješčara, trijaskih krečnjaka i škriljaca. Ovaj prostor spušten je početkom oligocena, za vrijeme alpskog nabiranja i ispunjen je jezerskim oligo miocenskim naslagama.</p>
+		
+<hr>
+	<footer id="footer">
+	<p>Copyright &copy; Visoko.ba</p>
+	</footer>
+	
+<script>
+	function filterPath(string) {
+  return string
+    .replace(/^\//, '')
+    .replace(/(index|default).[a-zA-Z]{3,4}$/, '')
+    .replace(/\/$/, '');
+}
+
+var locationPath = filterPath(location.pathname);
+$('a[href*="#"]').each(function () {
+  var thisPath = filterPath(this.pathname) || locationPath;
+  var hash = this.hash;
+  if ($("#" + hash.replace(/#/, '')).length) {
+    if (locationPath == thisPath && (location.hostname == this.hostname || !this.hostname) && this.hash.replace(/#/, '')) {
+      var $target = $(hash), target = this.hash;
+      if (target) {
+        $(this).click(function (event) {
+          event.preventDefault();
+          $('html, body').animate({scrollTop: $target.offset().top}, 1000, function () {
+            location.hash = target; 
+            $target.focus();
+            if ($target.is(":focus")){ //checking if the target was focused
+              return false;
+            }else{
+              $target.attr('tabindex','-1'); //Adding tabindex for elements not focusable
+              $target.focus(); //Setting focus
+            };
+          });       
+        });
+      }
+    }
+  }
+});
+</script>
+		
+</div>			
+</body>
+</html>

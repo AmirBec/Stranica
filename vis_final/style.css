@@ -1,0 +1,349 @@
+@charset "utf-8";
+/* CSS Document */
+
+body{background-image: url("visoko01.jpg");
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+    background-size: cover;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+	
+}
+h1, h2, h3, h4, h5, h6{font-family: 'Oswald', sans-serif;
+font-weight: 400;
+font-size: 0.5em 0.3em;
+
+}
+#Visoko1{
+  margin: 10px 0 0 70px;
+  width: 800px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px rgba(0, 0, 0, 0.19);
+  text-align: center;
+  padding: 10px;
+  border-radius:8px;
+	
+}
+img {
+    width: 100%; 
+    height: 100%; 
+    object-fit: contain;
+
+}
+#wrapper  {
+    background: rgba(240, 246, 249, 0.8);
+	margin: 20px auto;
+	width:  960px;
+	padding: 15px;
+
+}
+
+#header{
+	background: #330E44;
+	color: white;
+	padding: 5px;
+	overflow: hidden;
+	animation: header-change infinite 10s;
+}
+	@keyframes header-change {
+	0% { background: #2D004F;
+		
+	}
+	30% { background: #8B4FB7;
+		
+	}
+
+	70% { background: #7900FF;
+		
+	}
+	100% { background: #2D004F;
+		
+	}
+}	
+
+#grb{
+	float:right;
+    width: 10%; 
+    height: 10%; 
+    object-fit: contain;
+}
+
+
+#naslov{
+	float: left;
+	font-size: 25px;
+    font-family:monospace;
+}
+
+#logo {
+	height:40px;
+	background: #330E44;
+	color: white;
+	animation: header-change infinite 10s;
+}
+	@keyframes header-change {
+	0% { background: #2D004F;
+		
+	}
+	30% { background: #8B4FB7;
+		
+	}
+
+	70% { background: #7900FF;
+		
+	}
+	100% { background: #2D004F;
+		
+	}
+}
+#main{
+	width: 650px;
+	float: left;
+	margin: 15px 0 10px 0;
+	border-bottom: 1px solid #000000 ;  
+}
+#nav{
+	height: 40px;
+	margin: 10px 0 0 0;
+	background: #E7E3E3;
+	color: black; 
+	
+}
+
+#nav ul{
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	float: left;
+
+}
+#nav ul li{
+	display: inline-block;
+	position: relative;
+   
+}
+#nav ul li a{
+	padding: 10px 7px;
+	height: 20px;
+	line-height: 20px;
+	display: block;
+	transition: 1s all ease;
+	
+}
+#nav ul li a:link,
+#nav ul li a:visited{
+	color: #000000;
+	text-decoration: none;
+	
+}
+#nav ul li a:hover{
+	color: #FFFFFF;
+	text-decoration: none;
+	background: #330E44;
+	transition: 0.5s all ease;
+	
+}
+#nav ul li a:active{
+	color: #FFFFFF;
+	text-decoration: none;
+	background: #BBB;
+}
+
+#nav ul li ul{
+	background: rgba(213,213,213,0.72);
+	position: absolute;
+	top: 100%;
+	left: 0;
+	width: auto;
+	display: none;
+    	
+}
+#nav ul li:hover ul{
+	display: block;
+	}
+#nav ul li ul li{
+	display: block;
+	
+}
+#social {
+	float: right;
+	font-size: 22px;
+	padding: 4px 10px 2px 0;
+	transition: 1s all ease;
+}
+#social a:link {
+    color: #000000;
+	text-decoration: none;
+	transition: 1s all ease;
+}
+#social a:hover {
+	color: #B07DDA;
+	text-decoration: none;
+	background: #E7E3E3;
+}
+#social a:active {
+	color: #333333;
+	text-decoration: none;
+	background: #BBB;
+}
+#sidebar {
+	width: 240px;
+	float: right;
+	margin: 24px 0 20px 0;
+	box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    text-align: center;
+	padding: 10px;
+	
+
+}
+#sidebar .block {
+	margin: 0 0 30px 0;
+	
+}
+#sidebar .block h2{
+	background: #330E44;
+	color: #FFF;
+	padding: 2px 5px;
+	animation: sidebar-change infinite 10s;
+}
+	@keyframes sidebar-change {
+	0% { background: #2D004F;
+		
+	}
+	30% { background: #8B4FB7;
+		
+	}
+
+	70% { background: #7900FF;
+		
+	}
+	100% { background: #2D004F;
+		
+	}
+}
+
+#footer {
+	background: #CACACA;
+	clear: both;
+	text-align: center;
+	font-size: 14px;
+	color: #000000;
+	padding: 10px;
+	 
+}
+#footer p {
+	margin: 0;
+}
+#sekcija1 {
+	height:40px;
+	width:150px;
+	background: #330E44;
+	color: white;
+ 	box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border-radius: 0;
+    text-align:center;
+	animation: section-change infinite 10s;
+}
+	@keyframes section-change {
+	0% { background: #2D004F;
+		
+	}
+	30% { background: #8B4FB7;
+		
+	}
+
+	70% { background: #7900FF;
+		
+	}
+	100% { background: #2D004F;
+		
+	}
+	
+}
+#sekcija2 {
+	height:45px;
+	width:150px;
+	background: #330E44;
+	color: white;
+ 	box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border-radius: 0;
+    text-align:center;
+	animation: section-change infinite 10s;
+}
+	@keyframes section-change {
+	0% { background: #2D004F;
+		
+	}
+	30% { background: #8B4FB7;
+		
+	}
+
+	70% { background: #7900FF;
+		
+	}
+	100% { background: #2D004F;
+		
+	}
+	
+}
+#temp {
+  float: right;
+  margin: 10px 0 10px 10px;
+  width: 400px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  text-align: center;
+  padding: 10px;
+  border-radius:2px;
+  
+}
+#zicara{
+  
+  margin: 10px 0 10px 70px;
+  width: 800px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  text-align: center;
+  padding: 10px;
+  border-radius:2px;
+	
+}
+#setaliste{
+	
+  margin: 10px 0 10px 70px;
+  width: 800px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  text-align: center;
+  padding: 10px;
+  border-radius:2px;
+	
+}
+#about {
+	background: url("ParkRavne1.jpg") center center / cover no-repeat fixed;
+	padding: 80px 0;
+    
+}
+#aboutWrap {
+	background: rgba(240, 246, 249, 0.8);
+	padding: 80px;
+}
+
+#hero {
+	background: url("ParkRavne1.jpg") center center / cover no-repeat fixed;
+	padding: 80px 0;
+}
+#heroWrap {
+	background: rgba(240, 246, 249, 0.8);
+	padding: 80px;
+}
+#promo {
+background: rgba(157, 169, 193, 0.2);
+	clear: both;
+	text-align: center;
+	font-size: 18px;
+	color: #000000;
+	padding: 10px;
+}
+
+
+
+
+

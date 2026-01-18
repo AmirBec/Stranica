@@ -1,0 +1,132 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Povijest</title>
+<link href="style.css" rel="stylesheet" type="text/css">
+<script
+ src="https://code.jquery.com/jquery-1.12.4.min.js"
+ integrity="sha256-ZosEbRLbNQzLpnKIkEdrPv7lOy9C27hHQ+Xp8a4MxAQ="
+ crossorigin="anonymous">	
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Oswald&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/da7212fd7a.js" crossorigin="anonymous"></script>
+
+</head>
+	
+
+<body>
+	<div id="wrapper">
+	<header id="header">
+		<div id="logo">
+			<h1>Klima</h1> 
+		</div>
+		</header>
+			
+	<nav id="nav">
+		<ul>
+			<li><a href="index.html">Početna stranica</a></li>
+			<li><a href="Povijest.html">Povijest</a></li>
+			<li><a href="Geografija.html">Geografija</a>
+			<ul>
+				<li><a href="sub1.html">Klima</a></li>
+			</ul>
+			
+			</li>
+			<li><a href="Turizam.html">Turizam</a></li>
+		</ul>
+		
+	<div id="social">
+		<a href="#"><i class="fab fa-facebook-square"></i></a>
+		<a href="#"><i class="fab fa-twitter-square"></i></a>
+		<a href="#"><i class="fab fa-instagram-square"></i></a>
+		
+	</div>
+	</nav>
+		
+		
+	<main id="main">
+		
+		<div id="temp">
+        <img src="visoko-meteo-average-weather.webp" alt="temperature">
+		</div>
+		
+	<p>
+		Grad pripada južnom dijelu umjerenog pojasa. Na području grada preovladava umjereno kontinentalna vlažna klima, umjereno topla vlažna klima sa toplim ljetom od 18 – 22 C. Srednja godišnja temperatura je 9,5 C. U toku godine dva mjeseca imaju negativne temperature. Januar je najhladniji mjesec u godini sa srednjom temperaturom od  -2,6 C. Apsolutna minimalna temperatura je također izmjerena u januaru i iznosila je 14,1 C. Najtopliji mjesec je august sa srednjom temperaturom od 18,9 C. Apsolutna maksimalna temperatura izmjerena je u augustu i iznosila je 36,6 C. Područje grada Visokog u zimskim mjesecima karekteriše pojava temperaturnih inverzija, uslijed čega dolazi do prizemne kondenzacije vodene pare što često uzrokuje pojavu magle, naročito u dolini rijeke Bosne. Količina padavina ima veliki značaj za razvoj poljoprivrede. Maksimum padavina javlja se u novembru i decembru, dok se sporedni maksimum javlja u maju. Minimum padavina je u februaru a sporedni minimum u augustu. Godišnja količina padavina iznosi oko 930 mm. Osunčanost iznosi oko 1.742 sata godišnje.
+	</p>
+		
+		
+		
+	</main>
+		
+		<aside id="sidebar">
+		
+	<article class="block">
+		<h2>Rijeke</h2>
+		<p>Bosna je rijeka u Bosni i Hercegovini. Izvire iz kraških vrela u selu Vrutci u blizini Ilidže u podnožju planine Igman na 500 m nadmorske visine. Sam lokalitet izvora se naziva Vrelo Bosne i poznato je sarajevsko izletište.
+            
+		</p>
+        <p>Fojnička rijeka je rijeka u Bosni i Hercegovini, lijeva pritoka Bosne. Prolazi kroz Fojnicu, Kiseljak i Visoko. U Bosnu se ulijeva u Visokom na nadmorskoj visini od 430 m.</p>
+	</article>
+			
+	  
+		
+		<article class="block">
+			
+		<hr>
+		<img src="rijeka-bosna-fojnica-sastavci.jpg" alt="miljacka">	
+		<h2>Bosna i Fojnica</h2>
+		
+	</article>
+			
+	    </aside>
+		
+		
+			
+		
+	
+		
+	
+		
+	<footer id="footer">
+	<p>Copyright &copy; Visoko.ba</p>
+	</footer>
+		
+<script>
+	function filterPath(string) {
+  return string
+    .replace(/^\//, '')
+    .replace(/(index|default).[a-zA-Z]{3,4}$/, '')
+    .replace(/\/$/, '');
+}
+
+var locationPath = filterPath(location.pathname);
+$('a[href*="#"]').each(function () {
+  var thisPath = filterPath(this.pathname) || locationPath;
+  var hash = this.hash;
+  if ($("#" + hash.replace(/#/, '')).length) {
+    if (locationPath == thisPath && (location.hostname == this.hostname || !this.hostname) && this.hash.replace(/#/, '')) {
+      var $target = $(hash), target = this.hash;
+      if (target) {
+        $(this).click(function (event) {
+          event.preventDefault();
+          $('html, body').animate({scrollTop: $target.offset().top}, 1000, function () {
+            location.hash = target; 
+            $target.focus();
+            if ($target.is(":focus")){ //checking if the target was focused
+              return false;
+            }else{
+              $target.attr('tabindex','-1'); //Adding tabindex for elements not focusable
+              $target.focus(); //Setting focus
+            };
+          });       
+        });
+      }
+    }
+  }
+});
+</script>	
+</div>
+	
+</body>
+</html>
